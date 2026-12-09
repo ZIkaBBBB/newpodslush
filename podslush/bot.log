@@ -1,0 +1,340 @@
+2026-12-07 15:26:38,481 INFO Бот @QazxswooooBOT запущен
+2026-12-07 15:34:00,293 INFO Бот @QazxswooooBOT запущен
+2026-12-07 15:34:00,415 ERROR Threaded polling exception: A request to the Telegram API was unsuccessful. Error code: 409. Description: Conflict: terminated by other getUpdates request; make sure that only one bot instance is running
+2026-12-07 15:34:03,705 ERROR Ошибка поллинга: A request to the Telegram API was unsuccessful. Error code: 409. Description: Conflict: terminated by other getUpdates request; make sure that only one bot instance is running
+Traceback (most recent call last):
+  File "c:\Users\MSI\Documents\podslush\bot.py", line 411, in main
+    bot.infinity_polling(skip_pending=True, timeout=30)
+    ~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\MSI\AppData\Local\Python\pythoncore-3.14-64\Lib\site-packages\telebot\__init__.py", line 1227, in infinity_polling
+    self.__skip_updates()
+    ~~~~~~~~~~~~~~~~~~~^^
+  File "C:\Users\MSI\AppData\Local\Python\pythoncore-3.14-64\Lib\site-packages\telebot\__init__.py", line 687, in __skip_updates
+    self.get_updates(offset=-1)
+    ~~~~~~~~~~~~~~~~^^^^^^^^^^^
+  File "C:\Users\MSI\AppData\Local\Python\pythoncore-3.14-64\Lib\site-packages\telebot\__init__.py", line 673, in get_updates
+    json_updates = apihelper.get_updates(
+        self.token, offset=offset, limit=limit, timeout=timeout, allowed_updates=allowed_updates,
+        long_polling_timeout=long_polling_timeout)
+  File "C:\Users\MSI\AppData\Local\Python\pythoncore-3.14-64\Lib\site-packages\telebot\apihelper.py", line 406, in get_updates
+    return _make_request(token, method_url, params=payload)
+  File "C:\Users\MSI\AppData\Local\Python\pythoncore-3.14-64\Lib\site-packages\telebot\apihelper.py", line 181, in _make_request
+    json_result = _check_result(method_name, result)
+  File "C:\Users\MSI\AppData\Local\Python\pythoncore-3.14-64\Lib\site-packages\telebot\apihelper.py", line 210, in _check_result
+    raise ApiTelegramException(method_name, result, result_json)
+telebot.apihelper.ApiTelegramException: A request to the Telegram API was unsuccessful. Error code: 409. Description: Conflict: terminated by other getUpdates request; make sure that only one bot instance is running
+2026-12-07 15:34:08,754 ERROR Threaded polling exception: A request to the Telegram API was unsuccessful. Error code: 409. Description: Conflict: terminated by other getUpdates request; make sure that only one bot instance is running
+2026-12-07 15:34:12,295 ERROR Ошибка поллинга: A request to the Telegram API was unsuccessful. Error code: 409. Description: Conflict: terminated by other getUpdates request; make sure that only one bot instance is running
+Traceback (most recent call last):
+  File "c:\Users\MSI\Documents\podslush\bot.py", line 411, in main
+    bot.infinity_polling(skip_pending=True, timeout=30)
+    ~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\MSI\AppData\Local\Python\pythoncore-3.14-64\Lib\site-packages\telebot\__init__.py", line 1227, in infinity_polling
+    self.__skip_updates()
+    ~~~~~~~~~~~~~~~~~~~^^
+  File "C:\Users\MSI\AppData\Local\Python\pythoncore-3.14-64\Lib\site-packages\telebot\__init__.py", line 687, in __skip_updates
+    self.get_updates(offset=-1)
+    ~~~~~~~~~~~~~~~~^^^^^^^^^^^
+  File "C:\Users\MSI\AppData\Local\Python\pythoncore-3.14-64\Lib\site-packages\telebot\__init__.py", line 673, in get_updates
+    json_updates = apihelper.get_updates(
+        self.token, offset=offset, limit=limit, timeout=timeout, allowed_updates=allowed_updates,
+        long_polling_timeout=long_polling_timeout)
+  File "C:\Users\MSI\AppData\Local\Python\pythoncore-3.14-64\Lib\site-packages\telebot\apihelper.py", line 406, in get_updates
+    return _make_request(token, method_url, params=payload)
+  File "C:\Users\MSI\AppData\Local\Python\pythoncore-3.14-64\Lib\site-packages\telebot\apihelper.py", line 181, in _make_request
+    json_result = _check_result(method_name, result)
+  File "C:\Users\MSI\AppData\Local\Python\pythoncore-3.14-64\Lib\site-packages\telebot\apihelper.py", line 210, in _check_result
+    raise ApiTelegramException(method_name, result, result_json)
+telebot.apihelper.ApiTelegramException: A request to the Telegram API was unsuccessful. Error code: 409. Description: Conflict: terminated by other getUpdates request; make sure that only one bot instance is running
+2026-12-07 15:34:17,337 ERROR Threaded polling exception: A request to the Telegram API was unsuccessful. Error code: 409. Description: Conflict: terminated by other getUpdates request; make sure that only one bot instance is running
+2026-12-07 15:34:20,625 ERROR Ошибка поллинга: A request to the Telegram API was unsuccessful. Error code: 409. Description: Conflict: terminated by other getUpdates request; make sure that only one bot instance is running
+Traceback (most recent call last):
+  File "c:\Users\MSI\Documents\podslush\bot.py", line 411, in main
+    bot.infinity_polling(skip_pending=True, timeout=30)
+    ~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\MSI\AppData\Local\Python\pythoncore-3.14-64\Lib\site-packages\telebot\__init__.py", line 1227, in infinity_polling
+    self.__skip_updates()
+    ~~~~~~~~~~~~~~~~~~~^^
+  File "C:\Users\MSI\AppData\Local\Python\pythoncore-3.14-64\Lib\site-packages\telebot\__init__.py", line 687, in __skip_updates
+    self.get_updates(offset=-1)
+    ~~~~~~~~~~~~~~~~^^^^^^^^^^^
+  File "C:\Users\MSI\AppData\Local\Python\pythoncore-3.14-64\Lib\site-packages\telebot\__init__.py", line 673, in get_updates
+    json_updates = apihelper.get_updates(
+        self.token, offset=offset, limit=limit, timeout=timeout, allowed_updates=allowed_updates,
+        long_polling_timeout=long_polling_timeout)
+  File "C:\Users\MSI\AppData\Local\Python\pythoncore-3.14-64\Lib\site-packages\telebot\apihelper.py", line 406, in get_updates
+    return _make_request(token, method_url, params=payload)
+  File "C:\Users\MSI\AppData\Local\Python\pythoncore-3.14-64\Lib\site-packages\telebot\apihelper.py", line 181, in _make_request
+    json_result = _check_result(method_name, result)
+  File "C:\Users\MSI\AppData\Local\Python\pythoncore-3.14-64\Lib\site-packages\telebot\apihelper.py", line 210, in _check_result
+    raise ApiTelegramException(method_name, result, result_json)
+telebot.apihelper.ApiTelegramException: A request to the Telegram API was unsuccessful. Error code: 409. Description: Conflict: terminated by other getUpdates request; make sure that only one bot instance is running
+2026-12-07 15:34:25,665 ERROR Threaded polling exception: A request to the Telegram API was unsuccessful. Error code: 409. Description: Conflict: terminated by other getUpdates request; make sure that only one bot instance is running
+2026-12-07 15:34:29,204 ERROR Ошибка поллинга: A request to the Telegram API was unsuccessful. Error code: 409. Description: Conflict: terminated by other getUpdates request; make sure that only one bot instance is running
+Traceback (most recent call last):
+  File "c:\Users\MSI\Documents\podslush\bot.py", line 411, in main
+    bot.infinity_polling(skip_pending=True, timeout=30)
+    ~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\MSI\AppData\Local\Python\pythoncore-3.14-64\Lib\site-packages\telebot\__init__.py", line 1227, in infinity_polling
+    self.__skip_updates()
+    ~~~~~~~~~~~~~~~~~~~^^
+  File "C:\Users\MSI\AppData\Local\Python\pythoncore-3.14-64\Lib\site-packages\telebot\__init__.py", line 687, in __skip_updates
+    self.get_updates(offset=-1)
+    ~~~~~~~~~~~~~~~~^^^^^^^^^^^
+  File "C:\Users\MSI\AppData\Local\Python\pythoncore-3.14-64\Lib\site-packages\telebot\__init__.py", line 673, in get_updates
+    json_updates = apihelper.get_updates(
+        self.token, offset=offset, limit=limit, timeout=timeout, allowed_updates=allowed_updates,
+        long_polling_timeout=long_polling_timeout)
+  File "C:\Users\MSI\AppData\Local\Python\pythoncore-3.14-64\Lib\site-packages\telebot\apihelper.py", line 406, in get_updates
+    return _make_request(token, method_url, params=payload)
+  File "C:\Users\MSI\AppData\Local\Python\pythoncore-3.14-64\Lib\site-packages\telebot\apihelper.py", line 181, in _make_request
+    json_result = _check_result(method_name, result)
+  File "C:\Users\MSI\AppData\Local\Python\pythoncore-3.14-64\Lib\site-packages\telebot\apihelper.py", line 210, in _check_result
+    raise ApiTelegramException(method_name, result, result_json)
+telebot.apihelper.ApiTelegramException: A request to the Telegram API was unsuccessful. Error code: 409. Description: Conflict: terminated by other getUpdates request; make sure that only one bot instance is running
+2026-12-07 15:34:34,244 ERROR Threaded polling exception: A request to the Telegram API was unsuccessful. Error code: 409. Description: Conflict: terminated by other getUpdates request; make sure that only one bot instance is running
+2026-12-07 15:34:38,284 ERROR Ошибка поллинга: A request to the Telegram API was unsuccessful. Error code: 409. Description: Conflict: terminated by other getUpdates request; make sure that only one bot instance is running
+Traceback (most recent call last):
+  File "c:\Users\MSI\Documents\podslush\bot.py", line 411, in main
+    bot.infinity_polling(skip_pending=True, timeout=30)
+    ~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\MSI\AppData\Local\Python\pythoncore-3.14-64\Lib\site-packages\telebot\__init__.py", line 1227, in infinity_polling
+    self.__skip_updates()
+    ~~~~~~~~~~~~~~~~~~~^^
+  File "C:\Users\MSI\AppData\Local\Python\pythoncore-3.14-64\Lib\site-packages\telebot\__init__.py", line 687, in __skip_updates
+    self.get_updates(offset=-1)
+    ~~~~~~~~~~~~~~~~^^^^^^^^^^^
+  File "C:\Users\MSI\AppData\Local\Python\pythoncore-3.14-64\Lib\site-packages\telebot\__init__.py", line 673, in get_updates
+    json_updates = apihelper.get_updates(
+        self.token, offset=offset, limit=limit, timeout=timeout, allowed_updates=allowed_updates,
+        long_polling_timeout=long_polling_timeout)
+  File "C:\Users\MSI\AppData\Local\Python\pythoncore-3.14-64\Lib\site-packages\telebot\apihelper.py", line 406, in get_updates
+    return _make_request(token, method_url, params=payload)
+  File "C:\Users\MSI\AppData\Local\Python\pythoncore-3.14-64\Lib\site-packages\telebot\apihelper.py", line 181, in _make_request
+    json_result = _check_result(method_name, result)
+  File "C:\Users\MSI\AppData\Local\Python\pythoncore-3.14-64\Lib\site-packages\telebot\apihelper.py", line 210, in _check_result
+    raise ApiTelegramException(method_name, result, result_json)
+telebot.apihelper.ApiTelegramException: A request to the Telegram API was unsuccessful. Error code: 409. Description: Conflict: terminated by other getUpdates request; make sure that only one bot instance is running
+2026-12-07 15:34:43,325 ERROR Threaded polling exception: A request to the Telegram API was unsuccessful. Error code: 409. Description: Conflict: terminated by other getUpdates request; make sure that only one bot instance is running
+2026-12-07 15:34:46,614 ERROR Ошибка поллинга: A request to the Telegram API was unsuccessful. Error code: 409. Description: Conflict: terminated by other getUpdates request; make sure that only one bot instance is running
+Traceback (most recent call last):
+  File "c:\Users\MSI\Documents\podslush\bot.py", line 411, in main
+    bot.infinity_polling(skip_pending=True, timeout=30)
+    ~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\MSI\AppData\Local\Python\pythoncore-3.14-64\Lib\site-packages\telebot\__init__.py", line 1227, in infinity_polling
+    self.__skip_updates()
+    ~~~~~~~~~~~~~~~~~~~^^
+  File "C:\Users\MSI\AppData\Local\Python\pythoncore-3.14-64\Lib\site-packages\telebot\__init__.py", line 687, in __skip_updates
+    self.get_updates(offset=-1)
+    ~~~~~~~~~~~~~~~~^^^^^^^^^^^
+  File "C:\Users\MSI\AppData\Local\Python\pythoncore-3.14-64\Lib\site-packages\telebot\__init__.py", line 673, in get_updates
+    json_updates = apihelper.get_updates(
+        self.token, offset=offset, limit=limit, timeout=timeout, allowed_updates=allowed_updates,
+        long_polling_timeout=long_polling_timeout)
+  File "C:\Users\MSI\AppData\Local\Python\pythoncore-3.14-64\Lib\site-packages\telebot\apihelper.py", line 406, in get_updates
+    return _make_request(token, method_url, params=payload)
+  File "C:\Users\MSI\AppData\Local\Python\pythoncore-3.14-64\Lib\site-packages\telebot\apihelper.py", line 181, in _make_request
+    json_result = _check_result(method_name, result)
+  File "C:\Users\MSI\AppData\Local\Python\pythoncore-3.14-64\Lib\site-packages\telebot\apihelper.py", line 210, in _check_result
+    raise ApiTelegramException(method_name, result, result_json)
+telebot.apihelper.ApiTelegramException: A request to the Telegram API was unsuccessful. Error code: 409. Description: Conflict: terminated by other getUpdates request; make sure that only one bot instance is running
+2026-12-07 15:34:51,655 ERROR Threaded polling exception: A request to the Telegram API was unsuccessful. Error code: 409. Description: Conflict: terminated by other getUpdates request; make sure that only one bot instance is running
+2026-12-07 15:34:55,193 ERROR Ошибка поллинга: A request to the Telegram API was unsuccessful. Error code: 409. Description: Conflict: terminated by other getUpdates request; make sure that only one bot instance is running
+Traceback (most recent call last):
+  File "c:\Users\MSI\Documents\podslush\bot.py", line 411, in main
+    bot.infinity_polling(skip_pending=True, timeout=30)
+    ~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\MSI\AppData\Local\Python\pythoncore-3.14-64\Lib\site-packages\telebot\__init__.py", line 1227, in infinity_polling
+    self.__skip_updates()
+    ~~~~~~~~~~~~~~~~~~~^^
+  File "C:\Users\MSI\AppData\Local\Python\pythoncore-3.14-64\Lib\site-packages\telebot\__init__.py", line 687, in __skip_updates
+    self.get_updates(offset=-1)
+    ~~~~~~~~~~~~~~~~^^^^^^^^^^^
+  File "C:\Users\MSI\AppData\Local\Python\pythoncore-3.14-64\Lib\site-packages\telebot\__init__.py", line 673, in get_updates
+    json_updates = apihelper.get_updates(
+        self.token, offset=offset, limit=limit, timeout=timeout, allowed_updates=allowed_updates,
+        long_polling_timeout=long_polling_timeout)
+  File "C:\Users\MSI\AppData\Local\Python\pythoncore-3.14-64\Lib\site-packages\telebot\apihelper.py", line 406, in get_updates
+    return _make_request(token, method_url, params=payload)
+  File "C:\Users\MSI\AppData\Local\Python\pythoncore-3.14-64\Lib\site-packages\telebot\apihelper.py", line 181, in _make_request
+    json_result = _check_result(method_name, result)
+  File "C:\Users\MSI\AppData\Local\Python\pythoncore-3.14-64\Lib\site-packages\telebot\apihelper.py", line 210, in _check_result
+    raise ApiTelegramException(method_name, result, result_json)
+telebot.apihelper.ApiTelegramException: A request to the Telegram API was unsuccessful. Error code: 409. Description: Conflict: terminated by other getUpdates request; make sure that only one bot instance is running
+2026-12-07 15:35:00,237 ERROR Threaded polling exception: A request to the Telegram API was unsuccessful. Error code: 409. Description: Conflict: terminated by other getUpdates request; make sure that only one bot instance is running
+2026-12-07 15:35:04,277 ERROR Ошибка поллинга: A request to the Telegram API was unsuccessful. Error code: 409. Description: Conflict: terminated by other getUpdates request; make sure that only one bot instance is running
+Traceback (most recent call last):
+  File "c:\Users\MSI\Documents\podslush\bot.py", line 411, in main
+    bot.infinity_polling(skip_pending=True, timeout=30)
+    ~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\MSI\AppData\Local\Python\pythoncore-3.14-64\Lib\site-packages\telebot\__init__.py", line 1227, in infinity_polling
+    self.__skip_updates()
+    ~~~~~~~~~~~~~~~~~~~^^
+  File "C:\Users\MSI\AppData\Local\Python\pythoncore-3.14-64\Lib\site-packages\telebot\__init__.py", line 687, in __skip_updates
+    self.get_updates(offset=-1)
+    ~~~~~~~~~~~~~~~~^^^^^^^^^^^
+  File "C:\Users\MSI\AppData\Local\Python\pythoncore-3.14-64\Lib\site-packages\telebot\__init__.py", line 673, in get_updates
+    json_updates = apihelper.get_updates(
+        self.token, offset=offset, limit=limit, timeout=timeout, allowed_updates=allowed_updates,
+        long_polling_timeout=long_polling_timeout)
+  File "C:\Users\MSI\AppData\Local\Python\pythoncore-3.14-64\Lib\site-packages\telebot\apihelper.py", line 406, in get_updates
+    return _make_request(token, method_url, params=payload)
+  File "C:\Users\MSI\AppData\Local\Python\pythoncore-3.14-64\Lib\site-packages\telebot\apihelper.py", line 181, in _make_request
+    json_result = _check_result(method_name, result)
+  File "C:\Users\MSI\AppData\Local\Python\pythoncore-3.14-64\Lib\site-packages\telebot\apihelper.py", line 210, in _check_result
+    raise ApiTelegramException(method_name, result, result_json)
+telebot.apihelper.ApiTelegramException: A request to the Telegram API was unsuccessful. Error code: 409. Description: Conflict: terminated by other getUpdates request; make sure that only one bot instance is running
+2026-12-07 15:35:09,321 ERROR Threaded polling exception: A request to the Telegram API was unsuccessful. Error code: 409. Description: Conflict: terminated by other getUpdates request; make sure that only one bot instance is running
+2026-12-07 15:35:14,359 ERROR Ошибка поллинга: A request to the Telegram API was unsuccessful. Error code: 409. Description: Conflict: terminated by other getUpdates request; make sure that only one bot instance is running
+Traceback (most recent call last):
+  File "c:\Users\MSI\Documents\podslush\bot.py", line 411, in main
+    bot.infinity_polling(skip_pending=True, timeout=30)
+    ~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\MSI\AppData\Local\Python\pythoncore-3.14-64\Lib\site-packages\telebot\__init__.py", line 1227, in infinity_polling
+    self.__skip_updates()
+    ~~~~~~~~~~~~~~~~~~~^^
+  File "C:\Users\MSI\AppData\Local\Python\pythoncore-3.14-64\Lib\site-packages\telebot\__init__.py", line 687, in __skip_updates
+    self.get_updates(offset=-1)
+    ~~~~~~~~~~~~~~~~^^^^^^^^^^^
+  File "C:\Users\MSI\AppData\Local\Python\pythoncore-3.14-64\Lib\site-packages\telebot\__init__.py", line 673, in get_updates
+    json_updates = apihelper.get_updates(
+        self.token, offset=offset, limit=limit, timeout=timeout, allowed_updates=allowed_updates,
+        long_polling_timeout=long_polling_timeout)
+  File "C:\Users\MSI\AppData\Local\Python\pythoncore-3.14-64\Lib\site-packages\telebot\apihelper.py", line 406, in get_updates
+    return _make_request(token, method_url, params=payload)
+  File "C:\Users\MSI\AppData\Local\Python\pythoncore-3.14-64\Lib\site-packages\telebot\apihelper.py", line 181, in _make_request
+    json_result = _check_result(method_name, result)
+  File "C:\Users\MSI\AppData\Local\Python\pythoncore-3.14-64\Lib\site-packages\telebot\apihelper.py", line 210, in _check_result
+    raise ApiTelegramException(method_name, result, result_json)
+telebot.apihelper.ApiTelegramException: A request to the Telegram API was unsuccessful. Error code: 409. Description: Conflict: terminated by other getUpdates request; make sure that only one bot instance is running
+2026-12-07 15:35:19,401 ERROR Threaded polling exception: A request to the Telegram API was unsuccessful. Error code: 409. Description: Conflict: terminated by other getUpdates request; make sure that only one bot instance is running
+2026-12-07 15:35:23,443 ERROR Ошибка поллинга: A request to the Telegram API was unsuccessful. Error code: 409. Description: Conflict: terminated by other getUpdates request; make sure that only one bot instance is running
+Traceback (most recent call last):
+  File "c:\Users\MSI\Documents\podslush\bot.py", line 411, in main
+    bot.infinity_polling(skip_pending=True, timeout=30)
+    ~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\MSI\AppData\Local\Python\pythoncore-3.14-64\Lib\site-packages\telebot\__init__.py", line 1227, in infinity_polling
+    self.__skip_updates()
+    ~~~~~~~~~~~~~~~~~~~^^
+  File "C:\Users\MSI\AppData\Local\Python\pythoncore-3.14-64\Lib\site-packages\telebot\__init__.py", line 687, in __skip_updates
+    self.get_updates(offset=-1)
+    ~~~~~~~~~~~~~~~~^^^^^^^^^^^
+  File "C:\Users\MSI\AppData\Local\Python\pythoncore-3.14-64\Lib\site-packages\telebot\__init__.py", line 673, in get_updates
+    json_updates = apihelper.get_updates(
+        self.token, offset=offset, limit=limit, timeout=timeout, allowed_updates=allowed_updates,
+        long_polling_timeout=long_polling_timeout)
+  File "C:\Users\MSI\AppData\Local\Python\pythoncore-3.14-64\Lib\site-packages\telebot\apihelper.py", line 406, in get_updates
+    return _make_request(token, method_url, params=payload)
+  File "C:\Users\MSI\AppData\Local\Python\pythoncore-3.14-64\Lib\site-packages\telebot\apihelper.py", line 181, in _make_request
+    json_result = _check_result(method_name, result)
+  File "C:\Users\MSI\AppData\Local\Python\pythoncore-3.14-64\Lib\site-packages\telebot\apihelper.py", line 210, in _check_result
+    raise ApiTelegramException(method_name, result, result_json)
+telebot.apihelper.ApiTelegramException: A request to the Telegram API was unsuccessful. Error code: 409. Description: Conflict: terminated by other getUpdates request; make sure that only one bot instance is running
+2026-12-07 15:35:28,490 ERROR Threaded polling exception: A request to the Telegram API was unsuccessful. Error code: 409. Description: Conflict: terminated by other getUpdates request; make sure that only one bot instance is running
+2026-12-07 15:35:36,528 ERROR Ошибка поллинга: A request to the Telegram API was unsuccessful. Error code: 409. Description: Conflict: terminated by other getUpdates request; make sure that only one bot instance is running
+Traceback (most recent call last):
+  File "c:\Users\MSI\Documents\podslush\bot.py", line 411, in main
+    bot.infinity_polling(skip_pending=True, timeout=30)
+    ~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\MSI\AppData\Local\Python\pythoncore-3.14-64\Lib\site-packages\telebot\__init__.py", line 1227, in infinity_polling
+    self.__skip_updates()
+    ~~~~~~~~~~~~~~~~~~~^^
+  File "C:\Users\MSI\AppData\Local\Python\pythoncore-3.14-64\Lib\site-packages\telebot\__init__.py", line 687, in __skip_updates
+    self.get_updates(offset=-1)
+    ~~~~~~~~~~~~~~~~^^^^^^^^^^^
+  File "C:\Users\MSI\AppData\Local\Python\pythoncore-3.14-64\Lib\site-packages\telebot\__init__.py", line 673, in get_updates
+    json_updates = apihelper.get_updates(
+        self.token, offset=offset, limit=limit, timeout=timeout, allowed_updates=allowed_updates,
+        long_polling_timeout=long_polling_timeout)
+  File "C:\Users\MSI\AppData\Local\Python\pythoncore-3.14-64\Lib\site-packages\telebot\apihelper.py", line 406, in get_updates
+    return _make_request(token, method_url, params=payload)
+  File "C:\Users\MSI\AppData\Local\Python\pythoncore-3.14-64\Lib\site-packages\telebot\apihelper.py", line 181, in _make_request
+    json_result = _check_result(method_name, result)
+  File "C:\Users\MSI\AppData\Local\Python\pythoncore-3.14-64\Lib\site-packages\telebot\apihelper.py", line 210, in _check_result
+    raise ApiTelegramException(method_name, result, result_json)
+telebot.apihelper.ApiTelegramException: A request to the Telegram API was unsuccessful. Error code: 409. Description: Conflict: terminated by other getUpdates request; make sure that only one bot instance is running
+2026-12-07 15:35:41,570 ERROR Threaded polling exception: A request to the Telegram API was unsuccessful. Error code: 409. Description: Conflict: terminated by other getUpdates request; make sure that only one bot instance is running
+2026-12-07 15:35:57,608 ERROR Ошибка поллинга: A request to the Telegram API was unsuccessful. Error code: 409. Description: Conflict: terminated by other getUpdates request; make sure that only one bot instance is running
+Traceback (most recent call last):
+  File "c:\Users\MSI\Documents\podslush\bot.py", line 411, in main
+    bot.infinity_polling(skip_pending=True, timeout=30)
+    ~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\MSI\AppData\Local\Python\pythoncore-3.14-64\Lib\site-packages\telebot\__init__.py", line 1227, in infinity_polling
+    self.__skip_updates()
+    ~~~~~~~~~~~~~~~~~~~^^
+  File "C:\Users\MSI\AppData\Local\Python\pythoncore-3.14-64\Lib\site-packages\telebot\__init__.py", line 687, in __skip_updates
+    self.get_updates(offset=-1)
+    ~~~~~~~~~~~~~~~~^^^^^^^^^^^
+  File "C:\Users\MSI\AppData\Local\Python\pythoncore-3.14-64\Lib\site-packages\telebot\__init__.py", line 673, in get_updates
+    json_updates = apihelper.get_updates(
+        self.token, offset=offset, limit=limit, timeout=timeout, allowed_updates=allowed_updates,
+        long_polling_timeout=long_polling_timeout)
+  File "C:\Users\MSI\AppData\Local\Python\pythoncore-3.14-64\Lib\site-packages\telebot\apihelper.py", line 406, in get_updates
+    return _make_request(token, method_url, params=payload)
+  File "C:\Users\MSI\AppData\Local\Python\pythoncore-3.14-64\Lib\site-packages\telebot\apihelper.py", line 181, in _make_request
+    json_result = _check_result(method_name, result)
+  File "C:\Users\MSI\AppData\Local\Python\pythoncore-3.14-64\Lib\site-packages\telebot\apihelper.py", line 210, in _check_result
+    raise ApiTelegramException(method_name, result, result_json)
+telebot.apihelper.ApiTelegramException: A request to the Telegram API was unsuccessful. Error code: 409. Description: Conflict: terminated by other getUpdates request; make sure that only one bot instance is running
+2026-12-07 15:36:02,650 ERROR Threaded polling exception: A request to the Telegram API was unsuccessful. Error code: 409. Description: Conflict: terminated by other getUpdates request; make sure that only one bot instance is running
+2026-12-07 15:36:34,691 ERROR Threaded polling exception: A request to the Telegram API was unsuccessful. Error code: 409. Description: Conflict: terminated by other getUpdates request; make sure that only one bot instance is running
+2026-12-07 15:36:37,984 ERROR Threaded polling exception: A request to the Telegram API was unsuccessful. Error code: 409. Description: Conflict: terminated by other getUpdates request; make sure that only one bot instance is running
+2026-12-07 15:37:49,165 ERROR Threaded polling exception: A request to the Telegram API was unsuccessful. Error code: 409. Description: Conflict: terminated by other getUpdates request; make sure that only one bot instance is running
+2026-12-07 15:37:52,470 ERROR Threaded polling exception: A request to the Telegram API was unsuccessful. Error code: 409. Description: Conflict: terminated by other getUpdates request; make sure that only one bot instance is running
+2026-12-07 15:38:52,506 ERROR Threaded polling exception: A request to the Telegram API was unsuccessful. Error code: 409. Description: Conflict: terminated by other getUpdates request; make sure that only one bot instance is running
+2026-12-07 15:38:55,795 ERROR Threaded polling exception: A request to the Telegram API was unsuccessful. Error code: 409. Description: Conflict: terminated by other getUpdates request; make sure that only one bot instance is running
+2026-12-07 15:39:55,835 ERROR Threaded polling exception: A request to the Telegram API was unsuccessful. Error code: 409. Description: Conflict: terminated by other getUpdates request; make sure that only one bot instance is running
+2026-12-07 15:39:59,124 ERROR Threaded polling exception: A request to the Telegram API was unsuccessful. Error code: 409. Description: Conflict: terminated by other getUpdates request; make sure that only one bot instance is running
+2026-12-07 15:40:02,090 INFO Бот @QazxswooooBOT запущен, админы: [5737718869]
+2026-12-07 15:46:30,363 INFO Бот @QazxswooooBOT запущен, админы: [5737718869]
+2026-12-07 15:46:30,483 ERROR Threaded polling exception: A request to the Telegram API was unsuccessful. Error code: 409. Description: Conflict: terminated by other getUpdates request; make sure that only one bot instance is running
+2026-12-07 15:46:33,773 ERROR Ошибка поллинга: A request to the Telegram API was unsuccessful. Error code: 409. Description: Conflict: terminated by other getUpdates request; make sure that only one bot instance is running
+Traceback (most recent call last):
+  File "C:\Users\MSI\Documents\podslush\bot.py", line 547, in main
+    bot.infinity_polling(skip_pending=True, timeout=30)
+    ~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\MSI\AppData\Local\Python\pythoncore-3.14-64\Lib\site-packages\telebot\__init__.py", line 1227, in infinity_polling
+    self.__skip_updates()
+    ~~~~~~~~~~~~~~~~~~~^^
+  File "C:\Users\MSI\AppData\Local\Python\pythoncore-3.14-64\Lib\site-packages\telebot\__init__.py", line 687, in __skip_updates
+    self.get_updates(offset=-1)
+    ~~~~~~~~~~~~~~~~^^^^^^^^^^^
+  File "C:\Users\MSI\AppData\Local\Python\pythoncore-3.14-64\Lib\site-packages\telebot\__init__.py", line 673, in get_updates
+    json_updates = apihelper.get_updates(
+        self.token, offset=offset, limit=limit, timeout=timeout, allowed_updates=allowed_updates,
+        long_polling_timeout=long_polling_timeout)
+  File "C:\Users\MSI\AppData\Local\Python\pythoncore-3.14-64\Lib\site-packages\telebot\apihelper.py", line 406, in get_updates
+    return _make_request(token, method_url, params=payload)
+  File "C:\Users\MSI\AppData\Local\Python\pythoncore-3.14-64\Lib\site-packages\telebot\apihelper.py", line 181, in _make_request
+    json_result = _check_result(method_name, result)
+  File "C:\Users\MSI\AppData\Local\Python\pythoncore-3.14-64\Lib\site-packages\telebot\apihelper.py", line 210, in _check_result
+    raise ApiTelegramException(method_name, result, result_json)
+telebot.apihelper.ApiTelegramException: A request to the Telegram API was unsuccessful. Error code: 409. Description: Conflict: terminated by other getUpdates request; make sure that only one bot instance is running
+2026-12-07 15:46:38,824 ERROR Threaded polling exception: A request to the Telegram API was unsuccessful. Error code: 409. Description: Conflict: terminated by other getUpdates request; make sure that only one bot instance is running
+2026-12-07 15:46:42,370 ERROR Ошибка поллинга: A request to the Telegram API was unsuccessful. Error code: 409. Description: Conflict: terminated by other getUpdates request; make sure that only one bot instance is running
+Traceback (most recent call last):
+  File "C:\Users\MSI\Documents\podslush\bot.py", line 547, in main
+    bot.infinity_polling(skip_pending=True, timeout=30)
+    ~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\MSI\AppData\Local\Python\pythoncore-3.14-64\Lib\site-packages\telebot\__init__.py", line 1227, in infinity_polling
+    self.__skip_updates()
+    ~~~~~~~~~~~~~~~~~~~^^
+  File "C:\Users\MSI\AppData\Local\Python\pythoncore-3.14-64\Lib\site-packages\telebot\__init__.py", line 687, in __skip_updates
+    self.get_updates(offset=-1)
+    ~~~~~~~~~~~~~~~~^^^^^^^^^^^
+  File "C:\Users\MSI\AppData\Local\Python\pythoncore-3.14-64\Lib\site-packages\telebot\__init__.py", line 673, in get_updates
+    json_updates = apihelper.get_updates(
+        self.token, offset=offset, limit=limit, timeout=timeout, allowed_updates=allowed_updates,
+        long_polling_timeout=long_polling_timeout)
+  File "C:\Users\MSI\AppData\Local\Python\pythoncore-3.14-64\Lib\site-packages\telebot\apihelper.py", line 406, in get_updates
+    return _make_request(token, method_url, params=payload)
+  File "C:\Users\MSI\AppData\Local\Python\pythoncore-3.14-64\Lib\site-packages\telebot\apihelper.py", line 181, in _make_request
+    json_result = _check_result(method_name, result)
+  File "C:\Users\MSI\AppData\Local\Python\pythoncore-3.14-64\Lib\site-packages\telebot\apihelper.py", line 210, in _check_result
+    raise ApiTelegramException(method_name, result, result_json)
+telebot.apihelper.ApiTelegramException: A request to the Telegram API was unsuccessful. Error code: 409. Description: Conflict: terminated by other getUpdates request; make sure that only one bot instance is running
+2026-12-07 15:46:47,419 ERROR Threaded polling exception: A request to the Telegram API was unsuccessful. Error code: 409. Description: Conflict: terminated by other getUpdates request; make sure that only one bot instance is running
+2026-12-07 15:47:01,315 INFO Бот @QazxswooooBOT запущен, админы: [5737718869]
+2026-12-07 16:02:56,233 ERROR Infinity polling exception: HTTPSConnectionPool(host='api.telegram.org', port=443): Read timed out. (read timeout=30)
+2026-12-07 16:12:25,186 INFO Канал: TOP SECRET (-1005994847133), админов добавлено: 0, участников в файле: 2
+2026-12-07 16:12:25,247 INFO Бот @QazxswooooBOT запущен, админы: [5737718869]
